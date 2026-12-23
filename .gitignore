@@ -374,3 +374,14 @@ debug_*.json
 /BBDown/*.mp4
 /BBDown/*.xml
 /BBDown/*.ass
+
+artifact/
+
+# local login credentials and QR leftovers
+BBDown.data
+BBDownTV.data
+BBDownApp.data
+qrcode.png
+
+# local download leftovers
+*.vclip
